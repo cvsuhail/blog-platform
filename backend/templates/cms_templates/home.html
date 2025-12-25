@@ -1,0 +1,39 @@
+{% load cms_tags sekizai_tags %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% page_attribute "page_title" %} - Home</title>
+    {% render_block "css" %}
+</head>
+<body>
+    {% cms_toolbar %}
+    <header>
+        <nav>
+            {% placeholder "navigation" %}
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero">
+            {% placeholder "hero" %}
+        </section>
+        
+        <section class="content">
+            {% placeholder "content" %}
+        </section>
+        
+        <section class="featured">
+            {% placeholder "featured" %}
+        </section>
+    </main>
+    
+    <footer>
+        {% placeholder "footer" %}
+    </footer>
+    
+    {% render_block "js" %}
+</body>
+</html>
+

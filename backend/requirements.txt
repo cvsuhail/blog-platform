@@ -1,0 +1,32 @@
+# Django Core
+Django>=4.2,<5.0
+djangocms-admin-style>=3.2.0
+
+# Django CMS
+django-cms>=3.11.0
+djangocms-text-ckeditor>=5.1.0
+djangocms-link>=3.0.0
+djangocms-file>=3.0.0
+djangocms-picture>=3.0.0
+djangocms-video>=3.0.0
+djangocms-googlemap>=2.0.0
+djangocms-snippet>=3.0.0
+djangocms-style>=3.0.0
+djangocms-column>=2.0.0
+djangocms-teaser>=0.2.0
+djangocms-page-meta>=1.4.5
+
+# Django REST Framework
+djangorestframework>=3.14.0
+django-cors-headers>=4.3.0
+
+# Database
+# SQLite is included with Python, no additional package needed
+
+# Utilities
+python-decouple>=3.8
+Pillow>=10.0.0
+
+# Development
+django-debug-toolbar>=4.2.0
+
